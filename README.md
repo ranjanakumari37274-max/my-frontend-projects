@@ -1,2 +1,2 @@
-# my-frontend-projects
+my-frontend-projects
 My frontend development projects using HTML, CSS and Bootstrap
